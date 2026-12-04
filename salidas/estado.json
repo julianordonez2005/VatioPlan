@@ -1,27 +1,27 @@
 {
   "fuente": "REAL",
-  "ultimo_dato": "2026-11-30 23:00",
+  "ultimo_dato": "2026-12-01 23:00",
   "fechas_planeadas": [
-    "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "metricas_modelo": {
-    "periodo_prueba": "2026-09-02 a 2026-11-30",
-    "horas_entrenamiento": 31992,
+    "periodo_prueba": "2026-09-03 a 2026-12-01",
+    "horas_entrenamiento": 32016,
     "horas_prueba": 2160,
-    "mae_modelo": 187.4180939927231,
-    "mae_base": 154.55130342592594,
-    "mape_modelo": 35.284917752525224,
-    "mape_base": 26.46852803056103,
-    "acierto_horas_baratas_modelo": 0.7402777777777778,
-    "acierto_horas_baratas_base": 0.7527777777777778,
-    "mejora_mae_pct": -21.26594201293792
+    "mae_modelo": 191.7544964761876,
+    "mae_base": 158.9069527777778,
+    "mape_modelo": 35.73394840396463,
+    "mape_base": 26.927365716168378,
+    "acierto_horas_baratas_modelo": 0.7375,
+    "acierto_horas_baratas_base": 0.75,
+    "mejora_mae_pct": -20.670929197380804
   },
   "perfiles": {
     "fabrica": {
       "usuario": "Cementos Argos · Planta Rioclaro (caso de referencia)",
-      "ahorro_real_backtest_pct": 17.8,
+      "ahorro_real_backtest_pct": 17.9,
       "reglas": "todas cumplen"
     },
     "flota": {
