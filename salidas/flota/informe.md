@@ -1,4 +1,4 @@
-### ⚡ Ahorro esperado: $9817972 COP (40.8 %) frente a carga inmediata
+### ⚡ Ahorro esperado: $8747580 COP (35.5 %) frente a carga inmediata
 **Qué hacer**
 - Padrón · turno A: 00:00–04:00
 - Padrón · turno B: 00:00–04:00
@@ -9,7 +9,7 @@
 **Confianza**
 - Ahorro real en backtest: 28.5 % (máximo 29.5 %, 89 días)
 **Riesgos y supuestos**
-- Exposición a bolsa: 50 %
-- Reglas: todas cumplen
-- Fuente de datos: REAL
-- Supuesto principal: uso de baterías de modelos BYD de tamaño equivalente al no ser públicas las del patio
+- Exposición a bolsa: 0.5  
+- Reglas: todas cumplen  
+- Fuente de datos: REAL  
+- Supuesto principal: capacidad de batería basada en modelos BYD de tamaño equivalente  
