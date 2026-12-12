@@ -1,4 +1,4 @@
-### ⚡ Ahorro esperado: $9043709 COP (30.2 %) frente a carga inmediata
+### ⚡ Ahorro esperado: $10010451 COP (32.8 %) frente a carga inmediata
 **Qué hacer**
 - Padrón · turno A: 00:00–04:00
 - Padrón · turno B: 00:00–04:00
@@ -9,7 +9,7 @@
 **Confianza**
 - Ahorro real en backtest: 27.1 % (máximo 28.0 %, 89 días)
 **Riesgos y supuestos**
-- Exposición a bolsa de 50 %
-- Reglas: todas cumplen
-- Fuente de datos: REAL
-- Supuesto principal: Capacidad de batería de los buses basada en modelos BYD de tamaño equivalente y límite de potencia de 8400 kW
+- Exposición a bolsa: 50 %.
+- Reglas: todas cumplen.
+- Fuente de datos: REAL.
+- Supuesto principal: Baterías estimadas con modelos BYD equivalentes.
