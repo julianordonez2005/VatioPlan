@@ -9,10 +9,10 @@
     "2026-12-17 desde las 12:00",
     "2026-12-18 desde las 12:00"
   ],
-  "costo_referencia_cop": 34591580,
-  "costo_vatioplan_cop": 25755822,
-  "ahorro_cop": 8835758,
-  "ahorro_pct": 25.5,
+  "costo_referencia_cop": 34619510,
+  "costo_vatioplan_cop": 25771771,
+  "ahorro_cop": 8847739,
+  "ahorro_pct": 25.6,
   "horario_recomendado_primera_ventana": {
     "Padrón · turno A": "00:00–04:00",
     "Padrón · turno B": "00:00–04:00",
@@ -31,13 +31,13 @@
     "02:00",
     "09:00"
   ],
-  "precio_max": 1484,
-  "precio_min": 528,
-  "precio_promedio": 850,
-  "mae_modelo": 207,
+  "precio_max": 1486,
+  "precio_min": 529,
+  "precio_promedio": 868,
+  "mae_modelo": 206,
   "acierto_horas_baratas": 0.75,
   "ahorro_real_backtest_pct": 26.7,
-  "ahorro_maximo_backtest_pct": 27.4,
+  "ahorro_maximo_backtest_pct": 27.3,
   "dias_backtest": 89,
   "exposicion_bolsa": 0.5,
   "limite_potencia_kw": 8400,
@@ -45,47 +45,47 @@
   "supuestos": "La capacidad de batería de los buses del patio no es pública: se usan las de los modelos BYD de tamaño equivalente. Cada punto doble de 150 kW carga dos buses a la vez (75 kW por bus). El límite del patio (8.400 kW) es la suma de los 56 puntos. Horas de llegada y salida en dos turnos, carga de llegada de 25–30 % y exposición a bolsa de 50 % son supuestos ajustables.",
   "comparacion_modelos": [
     {
-      "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
-      "MAE (COP/kWh)": 206.8,
-      "MAPE (%)": 33.8,
-      "Horas baratas acertadas (%)": 75.1,
+      "Candidato": "Promedio 4 semanas",
+      "MAE (COP/kWh)": 205.5,
+      "MAPE (%)": 33.0,
+      "Horas baratas acertadas (%)": 75.3,
       "Ahorro real en backtest (%)": 26.7
     },
     {
-      "Candidato": "Promedio 4 semanas",
-      "MAE (COP/kWh)": 206.8,
-      "MAPE (%)": 33.7,
+      "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
+      "MAE (COP/kWh)": 205.7,
+      "MAPE (%)": 33.1,
       "Horas baratas acertadas (%)": 75.0,
       "Ahorro real en backtest (%)": 26.7
     },
     {
       "Candidato": "Red neuronal (MLP) sobre promedio 4 semanas",
-      "MAE (COP/kWh)": 207.8,
-      "MAPE (%)": 34.0,
-      "Horas baratas acertadas (%)": 73.8,
-      "Ahorro real en backtest (%)": 26.4
+      "MAE (COP/kWh)": 207.4,
+      "MAPE (%)": 33.8,
+      "Horas baratas acertadas (%)": 75.0,
+      "Ahorro real en backtest (%)": 26.2
     },
     {
       "Candidato": "Ingenuo (hace 7 días)",
-      "MAE (COP/kWh)": 163.1,
+      "MAE (COP/kWh)": 164.0,
       "MAPE (%)": 24.2,
-      "Horas baratas acertadas (%)": 75.0,
-      "Ahorro real en backtest (%)": 25.3
-    },
-    {
-      "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
-      "MAE (COP/kWh)": 192.8,
-      "MAPE (%)": 32.1,
-      "Horas baratas acertadas (%)": 67.6,
-      "Ahorro real en backtest (%)": 24.5
+      "Horas baratas acertadas (%)": 74.9,
+      "Ahorro real en backtest (%)": 25.1
     },
     {
       "Candidato": "GB precio absoluto, todas las variables (versión original)",
-      "MAE (COP/kWh)": 226.6,
-      "MAPE (%)": 42.1,
-      "Horas baratas acertadas (%)": 64.2,
+      "MAE (COP/kWh)": 206.7,
+      "MAPE (%)": 36.4,
+      "Horas baratas acertadas (%)": 66.5,
+      "Ahorro real en backtest (%)": 24.1
+    },
+    {
+      "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
+      "MAE (COP/kWh)": 190.5,
+      "MAPE (%)": 31.2,
+      "Horas baratas acertadas (%)": 67.8,
       "Ahorro real en backtest (%)": 24.0
     }
   ],
-  "proveedor_ia": "Groq"
+  "proveedor_ia": "Gemini"
 }
