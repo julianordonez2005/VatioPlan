@@ -1,4 +1,4 @@
-### ⚡ Ahorro esperado: $43153438 COP (13.2 %) frente a operación actual  
+### ⚡ Ahorro esperado: $45871248 COP (14.2 %) frente a operación actual  
 **Qué hacer**  
 - Molino de crudo: 00:00–18:00  
 - Molino de cemento 1: 00:00–16:00  
@@ -13,7 +13,7 @@
 - Ahorro real en backtest: 16.2 % (máximo 16.2 %, 90 días)  
 
 **Riesgos y supuestos**  
-- Exposición a bolsa: 50 % (ajustable)  
+- Exposición a bolsa: 50 %  
 - Reglas: todas cumplen  
 - Fuente de datos: REAL  
-- Supuesto principal: Potencias estimadas con capacidad pública y consumos específicos, asumiendo 80 % de utilización.
+- Supuesto principal: potencias estimadas con capacidad pública, consumos específicos y 80 % de utilización (3.200 t/día de cemento, 1,55 t de harina cruda por t de clínker).
