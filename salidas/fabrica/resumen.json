@@ -5,14 +5,14 @@
   "plan_de_referencia": "Operación actual",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-21 desde las 00:00",
     "2026-12-22 desde las 00:00",
-    "2026-12-23 desde las 00:00"
+    "2026-12-23 desde las 00:00",
+    "2026-12-24 desde las 00:00"
   ],
-  "costo_referencia_cop": 325141929,
-  "costo_vatioplan_cop": 277083150,
-  "ahorro_cop": 48058779,
-  "ahorro_pct": 14.8,
+  "costo_referencia_cop": 325732329,
+  "costo_vatioplan_cop": 282678632,
+  "ahorro_cop": 43053697,
+  "ahorro_pct": 13.2,
   "horario_recomendado_primera_ventana": {
     "Molino de crudo": "00:00–18:00",
     "Molino de cemento 1": "00:00–16:00",
@@ -88,5 +88,5 @@
       "Ahorro real en backtest (%)": 14.8
     }
   ],
-  "proveedor_ia": "Groq"
+  "proveedor_ia": "Gemini"
 }

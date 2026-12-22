@@ -5,14 +5,14 @@
   "plan_de_referencia": "Carga inmediata",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-21 desde las 12:00",
     "2026-12-22 desde las 12:00",
-    "2026-12-23 desde las 12:00"
+    "2026-12-23 desde las 12:00",
+    "2026-12-24 desde las 12:00"
   ],
-  "costo_referencia_cop": 33456215,
-  "costo_vatioplan_cop": 24476762,
-  "ahorro_cop": 8979453,
-  "ahorro_pct": 26.8,
+  "costo_referencia_cop": 33748842,
+  "costo_vatioplan_cop": 26232556,
+  "ahorro_cop": 7516287,
+  "ahorro_pct": 22.3,
   "horario_recomendado_primera_ventana": {
     "Padrón · turno A": "00:00–04:00",
     "Padrón · turno B": "00:00–04:00",
@@ -87,5 +87,5 @@
       "Ahorro real en backtest (%)": 24.1
     }
   ],
-  "proveedor_ia": "Groq (corregido tras verificación)"
+  "proveedor_ia": "Gemini"
 }
