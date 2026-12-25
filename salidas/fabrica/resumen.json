@@ -5,14 +5,14 @@
   "plan_de_referencia": "Operación actual",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-24 desde las 00:00",
     "2026-12-25 desde las 00:00",
-    "2026-12-26 desde las 00:00"
+    "2026-12-26 desde las 00:00",
+    "2026-12-27 desde las 00:00"
   ],
-  "costo_referencia_cop": 340979761,
-  "costo_vatioplan_cop": 306038003,
-  "ahorro_cop": 34941759,
-  "ahorro_pct": 10.2,
+  "costo_referencia_cop": 336697981,
+  "costo_vatioplan_cop": 299987125,
+  "ahorro_cop": 36710855,
+  "ahorro_pct": 10.9,
   "horario_recomendado_primera_ventana": {
     "Molino de crudo": "00:00–18:00",
     "Molino de cemento 1": "00:00–16:00",
@@ -32,13 +32,13 @@
     "08:00",
     "09:00"
   ],
-  "precio_max": 1479,
-  "precio_min": 631,
-  "precio_promedio": 905,
-  "mae_modelo": 197,
-  "acierto_horas_baratas": 0.77,
-  "ahorro_real_backtest_pct": 15.7,
-  "ahorro_maximo_backtest_pct": 15.8,
+  "precio_max": 1326,
+  "precio_min": 648,
+  "precio_promedio": 914,
+  "mae_modelo": 194,
+  "acierto_horas_baratas": 0.75,
+  "ahorro_real_backtest_pct": 15.6,
+  "ahorro_maximo_backtest_pct": 15.6,
   "dias_backtest": 90,
   "exposicion_bolsa": 0.5,
   "limite_potencia_kw": 21000,
@@ -46,46 +46,46 @@
   "supuestos": "Argos no publica la potencia de cada equipo. Las potencias se estiman con la capacidad pública y los consumos específicos citados, suponiendo 80 % de utilización (3.200 t/día de cemento) y 1,55 t de harina cruda por t de clínker. La exposición a bolsa (50 %) es un supuesto ajustable.",
   "comparacion_modelos": [
     {
-      "Candidato": "Red neuronal (MLP) sobre promedio 4 semanas",
-      "MAE (COP/kWh)": 197.9,
-      "MAPE (%)": 30.5,
-      "Horas baratas acertadas (%)": 75.8,
-      "Ahorro real en backtest (%)": 15.7
-    },
-    {
       "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
-      "MAE (COP/kWh)": 196.7,
-      "MAPE (%)": 30.3,
-      "Horas baratas acertadas (%)": 76.9,
-      "Ahorro real en backtest (%)": 15.7
-    },
-    {
-      "Candidato": "Promedio 4 semanas",
-      "MAE (COP/kWh)": 196.6,
-      "MAPE (%)": 30.3,
-      "Horas baratas acertadas (%)": 76.5,
-      "Ahorro real en backtest (%)": 15.7
-    },
-    {
-      "Candidato": "Ingenuo (hace 7 días)",
-      "MAE (COP/kWh)": 173.0,
-      "MAPE (%)": 25.0,
-      "Horas baratas acertadas (%)": 74.3,
+      "MAE (COP/kWh)": 194.4,
+      "MAPE (%)": 29.8,
+      "Horas baratas acertadas (%)": 75.4,
       "Ahorro real en backtest (%)": 15.6
     },
     {
+      "Candidato": "Red neuronal (MLP) sobre promedio 4 semanas",
+      "MAE (COP/kWh)": 195.1,
+      "MAPE (%)": 29.8,
+      "Horas baratas acertadas (%)": 76.4,
+      "Ahorro real en backtest (%)": 15.6
+    },
+    {
+      "Candidato": "Promedio 4 semanas",
+      "MAE (COP/kWh)": 194.4,
+      "MAPE (%)": 29.8,
+      "Horas baratas acertadas (%)": 76.4,
+      "Ahorro real en backtest (%)": 15.6
+    },
+    {
+      "Candidato": "Ingenuo (hace 7 días)",
+      "MAE (COP/kWh)": 172.9,
+      "MAPE (%)": 24.9,
+      "Horas baratas acertadas (%)": 74.4,
+      "Ahorro real en backtest (%)": 15.4
+    },
+    {
       "Candidato": "GB precio absoluto, todas las variables (versión original)",
-      "MAE (COP/kWh)": 206.2,
-      "MAPE (%)": 34.4,
-      "Horas baratas acertadas (%)": 66.8,
-      "Ahorro real en backtest (%)": 15.2
+      "MAE (COP/kWh)": 198.9,
+      "MAPE (%)": 32.7,
+      "Horas baratas acertadas (%)": 69.6,
+      "Ahorro real en backtest (%)": 14.7
     },
     {
       "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
-      "MAE (COP/kWh)": 194.6,
-      "MAPE (%)": 30.3,
-      "Horas baratas acertadas (%)": 67.1,
-      "Ahorro real en backtest (%)": 14.1
+      "MAE (COP/kWh)": 195.7,
+      "MAPE (%)": 30.2,
+      "Horas baratas acertadas (%)": 66.0,
+      "Ahorro real en backtest (%)": 14.2
     }
   ],
   "proveedor_ia": "Gemini"
